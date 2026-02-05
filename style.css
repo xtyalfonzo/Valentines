@@ -1,0 +1,71 @@
+.work{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height:100vh;
+    font-family: 'Arial', sans-serif;
+}
+img{
+    width:300px;
+    height:auto;
+    margin: 20px 0;
+    transition: transform 0.5s ease;
+}
+.buttonG{
+    display:flex;
+    gap: 15px;
+}
+.yesB{
+    background-color: #ff4d6d;
+    color:white;
+    position: relative;
+}
+.noB{
+    background-color: #adb5bd;
+    color: white;
+}
+.yesB , .noB{
+  padding: 20px 40px;
+    font-size: 2rem;
+    border-radius: 50px;
+    border: none; 
+    cursor: pointer;
+    transition: transform 0.2s ease, all 0.2s;
+}
+.yesB:hover{
+    transform:scale(2.1);
+    z-index: 1000;
+}
+.noB:hover{
+    transform: scale(1.1);
+}
+#noButton {
+   min-width: 100px;
+    width: auto;
+    z-index: 999;
+    white-space: nowrap;
+    }
+.confetti {
+    position: fixed;
+    top: -50px;       
+    z-index: 9999;    
+    pointer-events: none;
+    animation: fall linear forwards;
+    
+    
+    background: none; 
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) translateX(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(50vh) translateX(20px) rotate(180deg);
+    }
+    100% {
+        transform: translateY(110vh) translateX(0) rotate(360deg);
+    }
+}

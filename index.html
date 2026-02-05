@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+        <title>Valentines?</title>
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+
+    <body> 
+        <div class="work">
+            <img src="images/Catflowers.webp" alt="Cat giving flowers">
+     
+            <h1 id="question">Would You be my Valentines?</h1>
+       
+            <div class="buttonG">
+                <button class="yesB" onclick="accept()">YESS</button>
+                <button class="noB" id="noButton" onmouseover="moveButton()">NO?</button>
+            </div>
+
+        </div>
+         <audio id="soundYes" loop>
+            <source src="sounds/soundY.mp3" type="audio/mpeg">
+            </audio>
+
+        <audio id="nope">
+            <source src="sounds/soundN.mp3" type="audio/mpeg">
+        </audio>
+    
+        <script src="Script.js"></script>
+    </body>
+</html>
